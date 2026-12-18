@@ -1,0 +1,2 @@
+# Installs this project in editable mode with test and code-metric tools.
+-e .[dev]
