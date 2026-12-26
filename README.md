@@ -166,3 +166,5 @@ This project was prepared as a three-student university team project. A contribu
 ## License
 
 No license.
+
+https://youtu.be/XmikPwkpbtg?si=9ABDAgCLWLjdH4cy project defense video.
